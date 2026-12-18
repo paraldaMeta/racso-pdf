@@ -1,0 +1,15 @@
+.DS_Store
+.venv/
+__pycache__/
+*.pyc
+*.log
+*.spec
+build/
+dist/
+release*/
+review/
+assist
+icon.png
+*.pdf
+*.zip
+*.app/
